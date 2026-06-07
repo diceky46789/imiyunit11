@@ -1,0 +1,1422 @@
+[
+  {
+    "id": "Q001",
+    "category": "基本・受動",
+    "jp": "患者は明日退院できる。",
+    "en": "The patient can be discharged tomorrow.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "unit": "can",
+          "predicate": "be discharged",
+          "time": "tomorrow"
+        }
+      }
+    ],
+    "explanation": "can が意味ユニット、be discharged が述語ユニットです。"
+  },
+  {
+    "id": "Q002",
+    "category": "完了＋否定",
+    "jp": "患者はまだ退院していない。",
+    "en": "The patient has not been discharged yet.",
+    "type": "否定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "unit": "has",
+          "pre": "not",
+          "predicate": "been discharged",
+          "post": "yet"
+        }
+      }
+    ],
+    "explanation": "not は述語前副詞、yet は述語後副詞です。"
+  },
+  {
+    "id": "Q003",
+    "category": "頻度副詞",
+    "jp": "創部は通常数日以内に改善する。",
+    "en": "The wound usually improves within a few days.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The wound",
+          "pre": "usually",
+          "predicate": "improves",
+          "time": "within a few days"
+        }
+      }
+    ],
+    "explanation": "usually は述語前副詞です。"
+  },
+  {
+    "id": "Q004",
+    "category": "診療",
+    "jp": "医師は患者に手術のリスクを丁寧に説明した。",
+    "en": "The doctor carefully explained the risks of surgery to the patient.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The doctor",
+          "pre": "carefully",
+          "predicate": "explained",
+          "object": "the risks of surgery",
+          "place": "to the patient"
+        }
+      }
+    ],
+    "explanation": "carefully は述語前副詞として置いています。"
+  },
+  {
+    "id": "Q005",
+    "category": "診療",
+    "jp": "私は創部を慎重に診察した。",
+    "en": "I examined the wound carefully.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "I",
+          "predicate": "examined",
+          "object": "the wound",
+          "post": "carefully"
+        }
+      }
+    ],
+    "explanation": "carefully は述語後副詞です。"
+  },
+  {
+    "id": "Q006",
+    "category": "比較",
+    "jp": "DCR-Aは従来法より有効かもしれない。",
+    "en": "DCR-A may be more effective than the conventional procedure.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "DCR-A",
+          "unit": "may",
+          "predicate": "be",
+          "complement": "more effective than the conventional procedure",
+          "comparison_unit": "more effective than"
+        }
+      }
+    ],
+    "explanation": "比較表現は補語に入れます。"
+  },
+  {
+    "id": "Q007",
+    "category": "主語説明",
+    "jp": "長期間流涙が続いている患者は手術を希望している。",
+    "en": "The patient with long-standing epiphora wants to undergo surgery.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "subject_desc": "with long-standing epiphora",
+          "unit": "wants to",
+          "predicate": "undergo",
+          "object": "surgery",
+          "verbal_unit": "to undergo"
+        }
+      }
+    ],
+    "explanation": "with long-standing epiphora は主語の説明です。"
+  },
+  {
+    "id": "Q008",
+    "category": "否定文",
+    "jp": "患者は痛みを訴えていない。",
+    "en": "The patient does not complain of pain.",
+    "type": "否定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "unit": "does",
+          "pre": "not",
+          "predicate": "complain of",
+          "object": "pain"
+        }
+      }
+    ],
+    "explanation": "does が意味ユニット、not が述語前副詞です。"
+  },
+  {
+    "id": "Q009",
+    "category": "疑問文",
+    "jp": "患者は明日歩けますか。",
+    "en": "Can the patient walk tomorrow?",
+    "type": "疑問文",
+    "connector": "",
+    "question": "Can",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the patient",
+          "unit": "can",
+          "predicate": "walk",
+          "time": "tomorrow"
+        }
+      }
+    ],
+    "explanation": "疑問文では Can を文頭に出します。"
+  },
+  {
+    "id": "Q010",
+    "category": "疑問文",
+    "jp": "患者はすでに退院していますか。",
+    "en": "Has the patient already been discharged?",
+    "type": "疑問文",
+    "connector": "",
+    "question": "Has",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the patient",
+          "unit": "has",
+          "pre": "already",
+          "predicate": "been discharged"
+        }
+      }
+    ],
+    "explanation": "Has を文頭に出し、already は述語前副詞です。"
+  },
+  {
+    "id": "Q011",
+    "category": "疑問文",
+    "jp": "なぜ患者はまだ退院していないのですか。",
+    "en": "Why has the patient not been discharged yet?",
+    "type": "疑問文",
+    "connector": "",
+    "question": "Why",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the patient",
+          "unit": "has",
+          "pre": "not",
+          "predicate": "been discharged",
+          "post": "yet"
+        }
+      }
+    ],
+    "explanation": "Why + has + 主語 + not + 述語ユニットの順です。"
+  },
+  {
+    "id": "Q012",
+    "category": "接続文",
+    "jp": "創部は改善したが、痛みは続いた。",
+    "en": "The wound improved, but the pain continued.",
+    "type": "接続文",
+    "connector": "but",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "第1文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The wound",
+          "predicate": "improved"
+        }
+      },
+      {
+        "name": "第2文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the pain",
+          "predicate": "continued"
+        }
+      }
+    ],
+    "explanation": "第1文と第2文を別々に作り、but でつなぎます。"
+  },
+  {
+    "id": "Q013",
+    "category": "接続文",
+    "jp": "出血が続いたので、私たちは圧迫した。",
+    "en": "The bleeding continued, so we applied compression.",
+    "type": "接続文",
+    "connector": "so",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "第1文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The bleeding",
+          "predicate": "continued"
+        }
+      },
+      {
+        "name": "第2文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "we",
+          "predicate": "applied",
+          "object": "compression"
+        }
+      }
+    ],
+    "explanation": "第1文の結果として第2文が続くので so を使います。"
+  },
+  {
+    "id": "Q014",
+    "category": "接続文",
+    "jp": "患者は来院し、医師は創部を確認した。",
+    "en": "The patient arrived, and the doctor checked the wound.",
+    "type": "接続文",
+    "connector": "and",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "第1文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "predicate": "arrived"
+        }
+      },
+      {
+        "name": "第2文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the doctor",
+          "predicate": "checked",
+          "object": "the wound"
+        }
+      }
+    ],
+    "explanation": "and は単純な追加です。"
+  },
+  {
+    "id": "Q015",
+    "category": "接続文",
+    "jp": "創部が赤かったので、私たちは抗菌薬を開始した。",
+    "en": "The wound was red, so we started antibiotics.",
+    "type": "接続文",
+    "connector": "so",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "第1文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The wound",
+          "predicate": "was",
+          "complement": "red"
+        }
+      },
+      {
+        "name": "第2文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "we",
+          "predicate": "started",
+          "object": "antibiotics"
+        }
+      }
+    ],
+    "explanation": "SVC の第1文と SVO の第2文を so でつなぎます。"
+  },
+  {
+    "id": "Q016",
+    "category": "接続文",
+    "jp": "創部は小さかったが、痛みは強かった。",
+    "en": "Although the wound was small, the pain was severe.",
+    "type": "接続文",
+    "connector": "although",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "第1文",
+        "title": "",
+        "marker": "Although",
+        "slots": {
+          "subject": "the wound",
+          "predicate": "was",
+          "complement": "small"
+        }
+      },
+      {
+        "name": "第2文",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the pain",
+          "predicate": "was",
+          "complement": "severe"
+        }
+      }
+    ],
+    "explanation": "Although は第1文の前に置きます。"
+  },
+  {
+    "id": "Q017",
+    "category": "仮定法",
+    "jp": "感染があれば、手術を延期します。",
+    "en": "If there is infection, we will postpone the operation.",
+    "type": "仮定法",
+    "connector": "",
+    "question": "",
+    "conditional": "If + will",
+    "clauses": [
+      {
+        "name": "If節",
+        "title": "",
+        "marker": "If",
+        "slots": {
+          "subject": "there",
+          "predicate": "is",
+          "object": "infection"
+        }
+      },
+      {
+        "name": "主節",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "we",
+          "unit": "will",
+          "predicate": "postpone",
+          "object": "the operation"
+        }
+      }
+    ],
+    "explanation": "現実に起こり得る条件は If + 現在形, will を使います。"
+  },
+  {
+    "id": "Q018",
+    "category": "仮定法",
+    "jp": "私があなたなら、早めに受診します。",
+    "en": "If I were you, I would visit a doctor early.",
+    "type": "仮定法",
+    "connector": "",
+    "question": "",
+    "conditional": "If + would",
+    "clauses": [
+      {
+        "name": "If節",
+        "title": "",
+        "marker": "If",
+        "slots": {
+          "subject": "I",
+          "predicate": "were",
+          "complement": "you"
+        }
+      },
+      {
+        "name": "主節",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "I",
+          "unit": "would",
+          "predicate": "visit",
+          "object": "a doctor",
+          "post": "early"
+        }
+      }
+    ],
+    "explanation": "仮定法では If I were you と would を組み合わせます。"
+  },
+  {
+    "id": "Q019",
+    "category": "仮定法",
+    "jp": "もし患者がもっと早く来院していれば、感染は軽かったかもしれない。",
+    "en": "If the patient had visited earlier, the infection might have been milder.",
+    "type": "仮定法",
+    "connector": "",
+    "question": "",
+    "conditional": "If + might have",
+    "clauses": [
+      {
+        "name": "If節",
+        "title": "",
+        "marker": "If",
+        "slots": {
+          "subject": "the patient",
+          "unit": "had",
+          "predicate": "visited",
+          "time": "earlier"
+        }
+      },
+      {
+        "name": "主節",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the infection",
+          "unit": "might have",
+          "predicate": "been",
+          "complement": "milder"
+        }
+      }
+    ],
+    "explanation": "過去の仮定は had + 過去分詞、結果側は might have been を使います。"
+  },
+  {
+    "id": "Q020",
+    "category": "that節",
+    "jp": "私は患者が安定していると思います。",
+    "en": "I think that the patient is stable.",
+    "type": "that節",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "主節",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "I",
+          "predicate": "think"
+        }
+      },
+      {
+        "name": "that節",
+        "title": "",
+        "marker": "that",
+        "slots": {
+          "subject": "the patient",
+          "predicate": "is",
+          "complement": "stable"
+        }
+      }
+    ],
+    "explanation": "think の後ろに that節を置きます。"
+  },
+  {
+    "id": "Q021",
+    "category": "wh節",
+    "jp": "医師はなぜ手術が必要かを説明した。",
+    "en": "The doctor explained why the operation was necessary.",
+    "type": "wh節",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "主節",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The doctor",
+          "predicate": "explained"
+        }
+      },
+      {
+        "name": "why節",
+        "title": "",
+        "marker": "why",
+        "slots": {
+          "subject": "the operation",
+          "predicate": "was",
+          "complement": "necessary"
+        }
+      }
+    ],
+    "explanation": "why節を目的語として使います。"
+  },
+  {
+    "id": "Q022",
+    "category": "不定詞・動名詞",
+    "jp": "患者は手術を受けることを決めた。",
+    "en": "The patient decided to undergo surgery.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "predicate": "decided",
+          "object": "to undergo surgery",
+          "verbal_unit": "to undergo"
+        }
+      }
+    ],
+    "explanation": "to undergo surgery が不定詞ユニットです。"
+  },
+  {
+    "id": "Q023",
+    "category": "不定詞・動名詞",
+    "jp": "私は論文を読むことを楽しんでいる。",
+    "en": "I enjoy reading papers.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "I",
+          "predicate": "enjoy",
+          "object": "reading papers",
+          "verbal_unit": "reading"
+        }
+      }
+    ],
+    "explanation": "reading papers が動名詞ユニットです。"
+  },
+  {
+    "id": "Q024",
+    "category": "場所時間手段",
+    "jp": "患者は2024年に当院で抗菌薬により治療された。",
+    "en": "The patient was treated at our hospital in 2024 with antibiotics.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "predicate": "was treated",
+          "place": "at our hospital",
+          "time": "in 2024",
+          "means": "with antibiotics"
+        }
+      }
+    ],
+    "explanation": "場所→時間→手段の順で整理します。"
+  },
+  {
+    "id": "Q025",
+    "category": "頻度・副詞",
+    "jp": "患者は数日以内に通常改善する。",
+    "en": "The patient usually improves within a few days.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "pre": "usually",
+          "predicate": "improves",
+          "time": "within a few days"
+        }
+      }
+    ],
+    "explanation": "usually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q026",
+    "category": "頻度・副詞",
+    "jp": "患者は術後にしばしば続く。",
+    "en": "The patient often continues after surgery.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "pre": "often",
+          "predicate": "continues",
+          "time": "after surgery"
+        }
+      }
+    ],
+    "explanation": "often を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q027",
+    "category": "頻度・副詞",
+    "jp": "患者は経過観察中に徐々に減少する。",
+    "en": "The patient gradually decreases during follow-up.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "pre": "gradually",
+          "predicate": "decreases",
+          "time": "during follow-up"
+        }
+      }
+    ],
+    "explanation": "gradually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q028",
+    "category": "頻度・副詞",
+    "jp": "患者は6か月以内にまれに再発する。",
+    "en": "The patient rarely recurs within six months.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "pre": "rarely",
+          "predicate": "recurs",
+          "time": "within six months"
+        }
+      }
+    ],
+    "explanation": "rarely を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q029",
+    "category": "頻度・副詞",
+    "jp": "創部は数日以内に通常改善する。",
+    "en": "The wound usually improves within a few days.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The wound",
+          "pre": "usually",
+          "predicate": "improves",
+          "time": "within a few days"
+        }
+      }
+    ],
+    "explanation": "usually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q030",
+    "category": "頻度・副詞",
+    "jp": "創部は術後にしばしば続く。",
+    "en": "The wound often continues after surgery.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The wound",
+          "pre": "often",
+          "predicate": "continues",
+          "time": "after surgery"
+        }
+      }
+    ],
+    "explanation": "often を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q031",
+    "category": "頻度・副詞",
+    "jp": "創部は経過観察中に徐々に減少する。",
+    "en": "The wound gradually decreases during follow-up.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The wound",
+          "pre": "gradually",
+          "predicate": "decreases",
+          "time": "during follow-up"
+        }
+      }
+    ],
+    "explanation": "gradually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q032",
+    "category": "頻度・副詞",
+    "jp": "創部は6か月以内にまれに再発する。",
+    "en": "The wound rarely recurs within six months.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The wound",
+          "pre": "rarely",
+          "predicate": "recurs",
+          "time": "within six months"
+        }
+      }
+    ],
+    "explanation": "rarely を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q033",
+    "category": "頻度・副詞",
+    "jp": "腫脹は数日以内に通常改善する。",
+    "en": "The swelling usually improves within a few days.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The swelling",
+          "pre": "usually",
+          "predicate": "improves",
+          "time": "within a few days"
+        }
+      }
+    ],
+    "explanation": "usually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q034",
+    "category": "頻度・副詞",
+    "jp": "腫脹は術後にしばしば続く。",
+    "en": "The swelling often continues after surgery.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The swelling",
+          "pre": "often",
+          "predicate": "continues",
+          "time": "after surgery"
+        }
+      }
+    ],
+    "explanation": "often を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q035",
+    "category": "頻度・副詞",
+    "jp": "腫脹は経過観察中に徐々に減少する。",
+    "en": "The swelling gradually decreases during follow-up.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The swelling",
+          "pre": "gradually",
+          "predicate": "decreases",
+          "time": "during follow-up"
+        }
+      }
+    ],
+    "explanation": "gradually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q036",
+    "category": "頻度・副詞",
+    "jp": "腫脹は6か月以内にまれに再発する。",
+    "en": "The swelling rarely recurs within six months.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The swelling",
+          "pre": "rarely",
+          "predicate": "recurs",
+          "time": "within six months"
+        }
+      }
+    ],
+    "explanation": "rarely を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q037",
+    "category": "頻度・副詞",
+    "jp": "痛みは数日以内に通常改善する。",
+    "en": "The pain usually improves within a few days.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The pain",
+          "pre": "usually",
+          "predicate": "improves",
+          "time": "within a few days"
+        }
+      }
+    ],
+    "explanation": "usually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q038",
+    "category": "頻度・副詞",
+    "jp": "痛みは術後にしばしば続く。",
+    "en": "The pain often continues after surgery.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The pain",
+          "pre": "often",
+          "predicate": "continues",
+          "time": "after surgery"
+        }
+      }
+    ],
+    "explanation": "often を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q039",
+    "category": "頻度・副詞",
+    "jp": "痛みは経過観察中に徐々に減少する。",
+    "en": "The pain gradually decreases during follow-up.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The pain",
+          "pre": "gradually",
+          "predicate": "decreases",
+          "time": "during follow-up"
+        }
+      }
+    ],
+    "explanation": "gradually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q040",
+    "category": "頻度・副詞",
+    "jp": "痛みは6か月以内にまれに再発する。",
+    "en": "The pain rarely recurs within six months.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The pain",
+          "pre": "rarely",
+          "predicate": "recurs",
+          "time": "within six months"
+        }
+      }
+    ],
+    "explanation": "rarely を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q041",
+    "category": "頻度・副詞",
+    "jp": "出血は数日以内に通常改善する。",
+    "en": "The bleeding usually improves within a few days.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The bleeding",
+          "pre": "usually",
+          "predicate": "improves",
+          "time": "within a few days"
+        }
+      }
+    ],
+    "explanation": "usually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q042",
+    "category": "頻度・副詞",
+    "jp": "出血は術後にしばしば続く。",
+    "en": "The bleeding often continues after surgery.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The bleeding",
+          "pre": "often",
+          "predicate": "continues",
+          "time": "after surgery"
+        }
+      }
+    ],
+    "explanation": "often を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q043",
+    "category": "頻度・副詞",
+    "jp": "出血は経過観察中に徐々に減少する。",
+    "en": "The bleeding gradually decreases during follow-up.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The bleeding",
+          "pre": "gradually",
+          "predicate": "decreases",
+          "time": "during follow-up"
+        }
+      }
+    ],
+    "explanation": "gradually を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q044",
+    "category": "頻度・副詞",
+    "jp": "出血は6か月以内にまれに再発する。",
+    "en": "The bleeding rarely recurs within six months.",
+    "type": "肯定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The bleeding",
+          "pre": "rarely",
+          "predicate": "recurs",
+          "time": "within six months"
+        }
+      }
+    ],
+    "explanation": "rarely を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q045",
+    "category": "否定文",
+    "jp": "患者は痛みを訴えない。",
+    "en": "The patient does not complain of pain.",
+    "type": "否定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "unit": "does",
+          "pre": "not",
+          "predicate": "complain of",
+          "object": "pain"
+        }
+      }
+    ],
+    "explanation": "not を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q046",
+    "category": "否定文",
+    "jp": "創部は出血しない。",
+    "en": "The wound does not bleed.",
+    "type": "否定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The wound",
+          "unit": "does",
+          "pre": "not",
+          "predicate": "bleed"
+        }
+      }
+    ],
+    "explanation": "not を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q047",
+    "category": "否定文",
+    "jp": "症状は改善していない。",
+    "en": "The symptoms have not improved yet.",
+    "type": "否定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The symptoms",
+          "unit": "have",
+          "pre": "not",
+          "predicate": "improved",
+          "post": "yet"
+        }
+      }
+    ],
+    "explanation": "not を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q048",
+    "category": "否定文",
+    "jp": "患者は退院していない。",
+    "en": "The patient has not been discharged yet.",
+    "type": "否定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The patient",
+          "unit": "has",
+          "pre": "not",
+          "predicate": "been discharged",
+          "post": "yet"
+        }
+      }
+    ],
+    "explanation": "not を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q049",
+    "category": "否定文",
+    "jp": "欠損部は再建されなかった。",
+    "en": "The defect was not reconstructed with a free flap.",
+    "type": "否定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "The defect",
+          "unit": "was",
+          "pre": "not",
+          "predicate": "reconstructed",
+          "means": "with a free flap"
+        }
+      }
+    ],
+    "explanation": "not を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q050",
+    "category": "否定文",
+    "jp": "私たちは感染を無視すべきではない。",
+    "en": "We should not ignore the infection.",
+    "type": "否定文",
+    "connector": "",
+    "question": "",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "We",
+          "unit": "should",
+          "pre": "not",
+          "predicate": "ignore",
+          "object": "the infection"
+        }
+      }
+    ],
+    "explanation": "not を述語前副詞として入力します。"
+  },
+  {
+    "id": "Q051",
+    "category": "疑問文",
+    "jp": "患者は退院できますか。",
+    "en": "Can the patient be discharged?",
+    "type": "疑問文",
+    "connector": "",
+    "question": "Can",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the patient",
+          "unit": "can",
+          "predicate": "be discharged"
+        }
+      }
+    ],
+    "explanation": "Can を疑問ユニットとして文頭に置きます。"
+  },
+  {
+    "id": "Q052",
+    "category": "疑問文",
+    "jp": "私たちは創部を確認すべきですか。",
+    "en": "Should we check the wound?",
+    "type": "疑問文",
+    "connector": "",
+    "question": "Should",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "we",
+          "unit": "should",
+          "predicate": "check",
+          "object": "the wound"
+        }
+      }
+    ],
+    "explanation": "Should を疑問ユニットとして文頭に置きます。"
+  },
+  {
+    "id": "Q053",
+    "category": "疑問文",
+    "jp": "症状は改善しましたか。",
+    "en": "Have the symptoms improved?",
+    "type": "疑問文",
+    "connector": "",
+    "question": "Have",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the symptoms",
+          "unit": "have",
+          "predicate": "improved"
+        }
+      }
+    ],
+    "explanation": "Have を疑問ユニットとして文頭に置きます。"
+  },
+  {
+    "id": "Q054",
+    "category": "疑問文",
+    "jp": "患者は昨日来院しましたか。",
+    "en": "Did the patient visit yesterday?",
+    "type": "疑問文",
+    "connector": "",
+    "question": "Did",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the patient",
+          "unit": "did",
+          "predicate": "visit",
+          "time": "yesterday"
+        }
+      }
+    ],
+    "explanation": "Did を疑問ユニットとして文頭に置きます。"
+  },
+  {
+    "id": "Q055",
+    "category": "疑問文",
+    "jp": "創部は通常出血しますか。",
+    "en": "Does the wound usually bleed?",
+    "type": "疑問文",
+    "connector": "",
+    "question": "Does",
+    "conditional": "",
+    "clauses": [
+      {
+        "name": "文本体",
+        "title": "",
+        "marker": "",
+        "slots": {
+          "subject": "the wound",
+          "unit": "does",
+          "pre": "usually",
+          "predicate": "bleed"
+        }
+      }
+    ],
+    "explanation": "Does を疑問ユニットとして文頭に置きます。"
+  }
+]
